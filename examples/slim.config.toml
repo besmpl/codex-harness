@@ -1,0 +1,4 @@
+# Install as ~/.codex/slim.config.toml and edit this absolute path.
+# Select explicitly with: codex --profile slim
+
+model_instructions_file = "/absolute/path/to/codex-harness/prompts/hardened-slim-base.md"

@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "experiment_date": "2026-07-19",
+  "claim_status": "directionally_supported_not_universally_proved",
+  "environment": {
+    "codex_cli_version": "0.144.5",
+    "model": "gpt-5.6-sol",
+    "model_reasoning_effort": "high",
+    "service_tier": "default",
+    "platform": "darwin-arm64",
+    "benchmark_repository": "https://github.com/Tura-AI/benchmark",
+    "benchmark_commit": "7e76255acf857ace62b84fd85cbf0d4c1ffc4d04",
+    "benchmark_task": "agourlay__zip-password-finder.source-port-python",
+    "timeout_ms": 1800000
+  },
+  "control": {
+    "id": "A1",
+    "base_instructions": "stock_codex",
+    "base_prompt_words": 2826,
+    "base_prompt_bytes": 17767,
+    "elapsed_ms": 1424239,
+    "first_output_ms": 5205,
+    "input_tokens": 2234595,
+    "cached_input_tokens": 2071296,
+    "output_tokens": 34322,
+    "reasoning_tokens": 11769,
+    "total_tokens": 2268917,
+    "llm_rounds": 34,
+    "peak_context_tokens": 86375,
+    "api_equivalent_cost_estimate_usd": 2.881803,
+    "automatic_evaluator": {
+      "status": "environment_error",
+      "error": "spawnSync python ENOENT"
+    },
+    "python3_rerun": {
+      "passed": 18,
+      "failed": 0,
+      "rerun_again_during_publication": true
+    }
+  },
+  "treatment": {
+    "id": "B1",
+    "base_instructions": "prompts/measured-slim-base.md",
+    "base_prompt_words": 156,
+    "base_prompt_bytes": 1095,
+    "elapsed_ms": 897851,
+    "first_output_ms": 1633,
+    "input_tokens": 1635670,
+    "cached_input_tokens": 1528064,
+    "output_tokens": 23602,
+    "reasoning_tokens": 6677,
+    "total_tokens": 1659272,
+    "llm_rounds": 28,
+    "peak_context_tokens": 79327,
+    "api_equivalent_cost_estimate_usd": 2.010122,
+    "automatic_evaluator": {
+      "passed": 18,
+      "failed": 0
+    }
+  },
+  "reductions_percent": {
+    "elapsed_ms": 36.96,
+    "first_output_ms": 68.63,
+    "input_tokens": 26.80,
+    "cached_input_tokens": 26.23,
+    "output_tokens": 31.23,
+    "reasoning_tokens": 43.27,
+    "total_tokens": 26.87,
+    "llm_rounds": 17.65,
+    "peak_context_tokens": 8.16,
+    "api_equivalent_cost_estimate_usd": 30.25
+  },
+  "excluded_runs": [
+    {
+      "id": "B2",
+      "reason": "interrupted_at_operator_request"
+    }
+  ],
+  "unrun_arms": ["A2"],
+  "reviewed_successor": {
+    "path": "prompts/hardened-slim-base.md",
+    "words": 128,
+    "bytes": 903,
+    "paid_tested": false
+  },
+  "lean_global_agents": {
+    "path": "examples/lean-global-AGENTS.md",
+    "words": 99,
+    "bytes": 691,
+    "paid_tested": false
+  },
+  "caveats": [
+    "one completed stochastic pair",
+    "one CLI coding workload",
+    "causal attribution to prompt length is unproved",
+    "cross-task and Desktop generalization are unproved",
+    "the hardened successor was reviewed but not paid-tested",
+    "effort, verbosity, compaction, service tier, plugin, and MCP effects were not isolated"
+  ]
+}
